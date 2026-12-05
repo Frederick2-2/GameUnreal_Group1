@@ -4368,3 +4368,354 @@ FPackageName: Skipped package /Game/Models/UVSetsMeshes/UV2/openPBR_shader2 has 
 [2026.12.05-00.44.12:634][777]LogInterchangeEngine: [Pending] Importing - Operation Completed.
 [2026.12.05-00.44.12:634][777]LogInterchangeEngine: [Success] Import Done
 [2026.12.05-00.44.14:205][872]LogMeshUtilities: Finished distance field build in 1.6s - 126x126x126 sparse distance field, 1.5Mb total, 0.1Mb always loaded, 41% occupied, 0 triangles, LargeRock
+[2026.12.05-00.45.33:367][224]LogUObjectHash: Compacting FUObjectHashTables data took   1.04ms
+[2026.12.05-00.45.34:476][224]LogSlate: Window 'Save Content' being destroyed
+[2026.12.05-00.45.34:489][224]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.05-00.45.34:565][224]LogFileHelpers: Saving Package: /Game/Models/UVSetsMeshes/UV8/CargoCrate
+[2026.12.05-00.45.34:565][224]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Models/UVSetsMeshes/UV8/CargoCrate] ([1] browsable assets)...
+[2026.12.05-00.45.34:641][224]OBJ SavePackage:     Rendered thumbnail for [StaticMesh /Game/Models/UVSetsMeshes/UV8/CargoCrate.CargoCrate]
+[2026.12.05-00.45.34:641][224]OBJ SavePackage: Finished generating thumbnails for package [/Game/Models/UVSetsMeshes/UV8/CargoCrate]
+[2026.12.05-00.45.34:641][224]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Models/UVSetsMeshes/UV8/CargoCrate" FILE="../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Content/Models/UVSetsMeshes/UV8/CargoCrate.uasset" SILENT=true
+[2026.12.05-00.45.34:655][224]LogSavePackage: Moving output files for package: /Game/Models/UVSetsMeshes/UV8/CargoCrate
+[2026.12.05-00.45.34:655][224]LogSavePackage: Moving '../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Saved/CargoCrate64C06FE949FF9CBDE438E08CDE778BF2.tmp' to '../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Content/Models/UVSetsMeshes/UV8/CargoCrate.uasset'
+[2026.12.05-00.45.34:656][224]LogFileHelpers: Saving Package: /Game/Models/UVSetsMeshes/UV11/HumanSized_SmallRock
+[2026.12.05-00.45.34:656][224]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Models/UVSetsMeshes/UV11/HumanSized_SmallRock] ([1] browsable assets)...
+[2026.12.05-00.45.34:667][224]OBJ SavePackage:     Rendered thumbnail for [StaticMesh /Game/Models/UVSetsMeshes/UV11/HumanSized_SmallRock.HumanSized_SmallRock]
+[2026.12.05-00.45.34:667][224]OBJ SavePackage: Finished generating thumbnails for package [/Game/Models/UVSetsMeshes/UV11/HumanSized_SmallRock]
+[2026.12.05-00.45.34:682][224]LogSavePackage: Moving output files for package: /Game/Models/UVSetsMeshes/UV11/HumanSized_SmallRock
+[2026.12.05-00.45.34:682][224]LogSavePackage: Moving '../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Saved/HumanSized_SmallRock0AA442D44170FF518C24F9860E6B8429.tmp' to '../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Content/Models/UVSetsMeshes/UV11/HumanSized_SmallRock.uasset'
+[2026.12.05-00.45.34:683][224]LogFileHelpers: Saving Package: /Game/Models/UVSetsMeshes/UV11/LargeRock
+[2026.12.05-00.45.34:683][224]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Models/UVSetsMeshes/UV11/LargeRock] ([1] browsable assets)...
+[2026.12.05-00.45.34:695][224]OBJ SavePackage:     Rendered thumbnail for [StaticMesh /Game/Models/UVSetsMeshes/UV11/LargeRock.LargeRock]
+[2026.12.05-00.45.34:695][224]OBJ SavePackage: Finished generating thumbnails for package [/Game/Models/UVSetsMeshes/UV11/LargeRock]
+[2026.12.05-00.45.34:695][224]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Models/UVSetsMeshes/UV11/LargeRock" FILE="../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Content/Models/UVSetsMeshes/UV11/LargeRock.uasset" SILENT=true
+[2026.12.05-00.45.34:710][224]LogSavePackage: Moving output files for package: /Game/Models/UVSetsMeshes/UV11/LargeRock
+[2026.12.05-00.45.34:710][224]LogSavePackage: Moving '../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Saved/LargeRockBEA461964BEAC6110BF796A43E54E823.tmp' to '../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Content/Models/UVSetsMeshes/UV11/LargeRock.uasset'
+[2026.12.05-00.45.34:711][224]LogFileHelpers: Saving Package: /Game/Models/UVSetsMeshes/UV11/MediumRock
+[2026.12.05-00.45.34:711][224]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Models/UVSetsMeshes/UV11/MediumRock] ([1] browsable assets)...
+[2026.12.05-00.45.34:721][224]OBJ SavePackage:     Rendered thumbnail for [StaticMesh /Game/Models/UVSetsMeshes/UV11/MediumRock.MediumRock]
+[2026.12.05-00.45.34:721][224]OBJ SavePackage: Finished generating thumbnails for package [/Game/Models/UVSetsMeshes/UV11/MediumRock]
+[2026.12.05-00.45.34:721][224]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Models/UVSetsMeshes/UV11/MediumRock" FILE="../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Content/Models/UVSetsMeshes/UV11/MediumRock.uasset" SILENT=true
+[2026.12.05-00.45.34:738][224]LogSavePackage: Moving output files for package: /Game/Models/UVSetsMeshes/UV11/MediumRock
+[2026.12.05-00.45.34:738][224]LogSavePackage: Moving '../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Saved/MediumRock8408CBAD411B06B4FF176ABD7ED505C9.tmp' to '../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Content/Models/UVSetsMeshes/UV11/MediumRock.uasset'
+[2026.12.05-00.45.34:738][224]LogFileHelpers: Saving Package: /Game/Models/UVSetsMeshes/UV3/ModularWallTrim
+[2026.12.05-00.45.34:740][224]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Models/UVSetsMeshes/UV3/ModularWallTrim] ([1] browsable assets)...
+[2026.12.05-00.45.34:749][224]OBJ SavePackage:     Rendered thumbnail for [StaticMesh /Game/Models/UVSetsMeshes/UV3/ModularWallTrim.ModularWallTrim]
+[2026.12.05-00.45.34:750][224]OBJ SavePackage: Finished generating thumbnails for package [/Game/Models/UVSetsMeshes/UV3/ModularWallTrim]
+[2026.12.05-00.45.34:758][224]LogSavePackage: Moving output files for package: /Game/Models/UVSetsMeshes/UV3/ModularWallTrim
+[2026.12.05-00.45.34:758][224]LogSavePackage: Moving '../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Saved/ModularWallTrim6F9420114B13D7BF318BBD990A5AC457.tmp' to '../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Content/Models/UVSetsMeshes/UV3/ModularWallTrim.uasset'
+[2026.12.05-00.45.34:759][224]LogFileHelpers: Saving Package: /Game/Models/UVSetsMeshes/UV3/ModularWallTrim_Corner
+[2026.12.05-00.45.34:759][224]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Models/UVSetsMeshes/UV3/ModularWallTrim_Corner] ([1] browsable assets)...
+[2026.12.05-00.45.34:769][224]OBJ SavePackage:     Rendered thumbnail for [StaticMesh /Game/Models/UVSetsMeshes/UV3/ModularWallTrim_Corner.ModularWallTrim_Corner]
+[2026.12.05-00.45.34:769][224]OBJ SavePackage: Finished generating thumbnails for package [/Game/Models/UVSetsMeshes/UV3/ModularWallTrim_Corner]
+[2026.12.05-00.45.34:779][224]LogSavePackage: Moving output files for package: /Game/Models/UVSetsMeshes/UV3/ModularWallTrim_Corner
+[2026.12.05-00.45.34:779][224]LogSavePackage: Moving '../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Saved/ModularWallTrim_CornerF8399667400D2D437E1A55BA03A7ABB1.tmp' to '../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Content/Models/UVSetsMeshes/UV3/ModularWallTrim_Corner.uasset'
+[2026.12.05-00.45.34:780][224]LogFileHelpers: Saving Package: /Game/Models/UVSetsMeshes/UV4/RoofRail
+[2026.12.05-00.45.34:780][224]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Models/UVSetsMeshes/UV4/RoofRail] ([1] browsable assets)...
+[2026.12.05-00.45.34:790][224]OBJ SavePackage:     Rendered thumbnail for [StaticMesh /Game/Models/UVSetsMeshes/UV4/RoofRail.RoofRail]
+[2026.12.05-00.45.34:790][224]OBJ SavePackage: Finished generating thumbnails for package [/Game/Models/UVSetsMeshes/UV4/RoofRail]
+[2026.12.05-00.45.34:790][224]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Models/UVSetsMeshes/UV4/RoofRail" FILE="../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Content/Models/UVSetsMeshes/UV4/RoofRail.uasset" SILENT=true
+[2026.12.05-00.45.34:803][224]LogSavePackage: Moving output files for package: /Game/Models/UVSetsMeshes/UV4/RoofRail
+[2026.12.05-00.45.34:803][224]LogSavePackage: Moving '../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Saved/RoofRail1F6E73164BAA6497F90520947C37A6F1.tmp' to '../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Content/Models/UVSetsMeshes/UV4/RoofRail.uasset'
+[2026.12.05-00.45.34:804][224]LogFileHelpers: Saving Package: /Game/Models/UVSetsMeshes/UV4/RoundWhiteDoor1
+[2026.12.05-00.45.34:804][224]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Models/UVSetsMeshes/UV4/RoundWhiteDoor1] ([1] browsable assets)...
+[2026.12.05-00.45.34:814][224]OBJ SavePackage:     Rendered thumbnail for [StaticMesh /Game/Models/UVSetsMeshes/UV4/RoundWhiteDoor1.RoundWhiteDoor1]
+[2026.12.05-00.45.34:814][224]OBJ SavePackage: Finished generating thumbnails for package [/Game/Models/UVSetsMeshes/UV4/RoundWhiteDoor1]
+[2026.12.05-00.45.34:825][224]LogSavePackage: Moving output files for package: /Game/Models/UVSetsMeshes/UV4/RoundWhiteDoor1
+[2026.12.05-00.45.34:825][224]LogSavePackage: Moving '../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Saved/RoundWhiteDoor12F0B12C643D20DF2F3E8B78BF6EFFB97.tmp' to '../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Content/Models/UVSetsMeshes/UV4/RoundWhiteDoor1.uasset'
+[2026.12.05-00.45.34:826][224]LogFileHelpers: Saving Package: /Game/Models/UVSetsMeshes/UV9/SM_ArtilleryShell
+[2026.12.05-00.45.34:826][224]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Models/UVSetsMeshes/UV9/SM_ArtilleryShell] ([1] browsable assets)...
+[2026.12.05-00.45.34:836][224]OBJ SavePackage:     Rendered thumbnail for [StaticMesh /Game/Models/UVSetsMeshes/UV9/SM_ArtilleryShell.SM_ArtilleryShell]
+[2026.12.05-00.45.34:836][224]OBJ SavePackage: Finished generating thumbnails for package [/Game/Models/UVSetsMeshes/UV9/SM_ArtilleryShell]
+[2026.12.05-00.45.34:848][224]LogSavePackage: Moving output files for package: /Game/Models/UVSetsMeshes/UV9/SM_ArtilleryShell
+[2026.12.05-00.45.34:848][224]LogSavePackage: Moving '../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Saved/SM_ArtilleryShellCF95AC44493008023C7BD1ADED53FF28.tmp' to '../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Content/Models/UVSetsMeshes/UV9/SM_ArtilleryShell.uasset'
+[2026.12.05-00.45.34:849][224]LogFileHelpers: Saving Package: /Game/Models/UVSetsMeshes/UV2/SM_Artillery_Autoloader
+[2026.12.05-00.45.34:849][224]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Models/UVSetsMeshes/UV2/SM_Artillery_Autoloader] ([1] browsable assets)...
+[2026.12.05-00.45.34:860][224]OBJ SavePackage:     Rendered thumbnail for [StaticMesh /Game/Models/UVSetsMeshes/UV2/SM_Artillery_Autoloader.SM_Artillery_Autoloader]
+[2026.12.05-00.45.34:860][224]OBJ SavePackage: Finished generating thumbnails for package [/Game/Models/UVSetsMeshes/UV2/SM_Artillery_Autoloader]
+[2026.12.05-00.45.34:870][224]LogSavePackage: Moving output files for package: /Game/Models/UVSetsMeshes/UV2/SM_Artillery_Autoloader
+[2026.12.05-00.45.34:870][224]LogSavePackage: Moving '../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Saved/SM_Artillery_AutoloaderFD7BDAF440CE813F9D70B6813E1EAFEE.tmp' to '../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Content/Models/UVSetsMeshes/UV2/SM_Artillery_Autoloader.uasset'
+[2026.12.05-00.45.34:870][224]LogFileHelpers: Saving Package: /Game/Models/UVSetsMeshes/UV2/SM_Artillery_FoundationA
+[2026.12.05-00.45.34:870][224]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Models/UVSetsMeshes/UV2/SM_Artillery_FoundationA] ([1] browsable assets)...
+[2026.12.05-00.45.34:881][224]OBJ SavePackage:     Rendered thumbnail for [StaticMesh /Game/Models/UVSetsMeshes/UV2/SM_Artillery_FoundationA.SM_Artillery_FoundationA]
+[2026.12.05-00.45.34:881][224]OBJ SavePackage: Finished generating thumbnails for package [/Game/Models/UVSetsMeshes/UV2/SM_Artillery_FoundationA]
+[2026.12.05-00.45.34:893][224]LogSavePackage: Moving output files for package: /Game/Models/UVSetsMeshes/UV2/SM_Artillery_FoundationA
+[2026.12.05-00.45.34:893][224]LogSavePackage: Moving '../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Saved/SM_Artillery_FoundationA08CB3F47405A4BF606275A9D76C3ABF9.tmp' to '../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Content/Models/UVSetsMeshes/UV2/SM_Artillery_FoundationA.uasset'
+[2026.12.05-00.45.34:893][224]LogFileHelpers: Saving Package: /Game/Models/UVSetsMeshes/UV7/SM_Barrel
+[2026.12.05-00.45.34:893][224]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Models/UVSetsMeshes/UV7/SM_Barrel] ([1] browsable assets)...
+[2026.12.05-00.45.34:905][224]OBJ SavePackage:     Rendered thumbnail for [StaticMesh /Game/Models/UVSetsMeshes/UV7/SM_Barrel.SM_Barrel]
+[2026.12.05-00.45.34:905][224]OBJ SavePackage: Finished generating thumbnails for package [/Game/Models/UVSetsMeshes/UV7/SM_Barrel]
+[2026.12.05-00.45.34:905][224]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Models/UVSetsMeshes/UV7/SM_Barrel" FILE="../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Content/Models/UVSetsMeshes/UV7/SM_Barrel.uasset" SILENT=true
+[2026.12.05-00.45.34:916][224]LogSavePackage: Moving output files for package: /Game/Models/UVSetsMeshes/UV7/SM_Barrel
+[2026.12.05-00.45.34:916][224]LogSavePackage: Moving '../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Saved/SM_BarrelEAFEA06E49ED6D339F34029F425E5070.tmp' to '../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Content/Models/UVSetsMeshes/UV7/SM_Barrel.uasset'
+[2026.12.05-00.45.34:917][224]LogFileHelpers: Saving Package: /Game/Models/UVSetsMeshes/UV7/SM_CargoCrate_Small
+[2026.12.05-00.45.34:917][224]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Models/UVSetsMeshes/UV7/SM_CargoCrate_Small] ([1] browsable assets)...
+[2026.12.05-00.45.34:928][224]OBJ SavePackage:     Rendered thumbnail for [StaticMesh /Game/Models/UVSetsMeshes/UV7/SM_CargoCrate_Small.SM_CargoCrate_Small]
+[2026.12.05-00.45.34:928][224]OBJ SavePackage: Finished generating thumbnails for package [/Game/Models/UVSetsMeshes/UV7/SM_CargoCrate_Small]
+[2026.12.05-00.45.34:938][224]LogSavePackage: Moving output files for package: /Game/Models/UVSetsMeshes/UV7/SM_CargoCrate_Small
+[2026.12.05-00.45.34:938][224]LogSavePackage: Moving '../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Saved/SM_CargoCrate_Small0196A98D40E2A6C16F28DCB6B972E437.tmp' to '../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Content/Models/UVSetsMeshes/UV7/SM_CargoCrate_Small.uasset'
+[2026.12.05-00.45.34:939][224]LogFileHelpers: Saving Package: /Game/Models/UVSetsMeshes/UV7/SM_ExplosvieBarrel
+[2026.12.05-00.45.34:939][224]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Models/UVSetsMeshes/UV7/SM_ExplosvieBarrel] ([1] browsable assets)...
+[2026.12.05-00.45.34:950][224]OBJ SavePackage:     Rendered thumbnail for [StaticMesh /Game/Models/UVSetsMeshes/UV7/SM_ExplosvieBarrel.SM_ExplosvieBarrel]
+[2026.12.05-00.45.34:950][224]OBJ SavePackage: Finished generating thumbnails for package [/Game/Models/UVSetsMeshes/UV7/SM_ExplosvieBarrel]
+[2026.12.05-00.45.34:959][224]LogSavePackage: Moving output files for package: /Game/Models/UVSetsMeshes/UV7/SM_ExplosvieBarrel
+[2026.12.05-00.45.34:959][224]LogSavePackage: Moving '../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Saved/SM_ExplosvieBarrel0661E65046B603145045D9A8531BE221.tmp' to '../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Content/Models/UVSetsMeshes/UV7/SM_ExplosvieBarrel.uasset'
+[2026.12.05-00.45.34:960][224]LogFileHelpers: Saving Package: /Game/Models/UVSetsMeshes/UV6/SM_FoldingChair
+[2026.12.05-00.45.34:960][224]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Models/UVSetsMeshes/UV6/SM_FoldingChair] ([1] browsable assets)...
+[2026.12.05-00.45.34:972][224]OBJ SavePackage:     Rendered thumbnail for [StaticMesh /Game/Models/UVSetsMeshes/UV6/SM_FoldingChair.SM_FoldingChair]
+[2026.12.05-00.45.34:972][224]OBJ SavePackage: Finished generating thumbnails for package [/Game/Models/UVSetsMeshes/UV6/SM_FoldingChair]
+[2026.12.05-00.45.34:984][224]LogSavePackage: Moving output files for package: /Game/Models/UVSetsMeshes/UV6/SM_FoldingChair
+[2026.12.05-00.45.34:984][224]LogSavePackage: Moving '../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Saved/SM_FoldingChair6DC0268D46AF49424F22718FD8441E34.tmp' to '../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Content/Models/UVSetsMeshes/UV6/SM_FoldingChair.uasset'
+[2026.12.05-00.45.34:985][224]LogFileHelpers: Saving Package: /Game/Models/UVSetsMeshes/UV6/SM_FoldingTable
+[2026.12.05-00.45.34:985][224]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Models/UVSetsMeshes/UV6/SM_FoldingTable] ([1] browsable assets)...
+[2026.12.05-00.45.34:995][224]OBJ SavePackage:     Rendered thumbnail for [StaticMesh /Game/Models/UVSetsMeshes/UV6/SM_FoldingTable.SM_FoldingTable]
+[2026.12.05-00.45.34:995][224]OBJ SavePackage: Finished generating thumbnails for package [/Game/Models/UVSetsMeshes/UV6/SM_FoldingTable]
+[2026.12.05-00.45.35:006][224]LogSavePackage: Moving output files for package: /Game/Models/UVSetsMeshes/UV6/SM_FoldingTable
+[2026.12.05-00.45.35:006][224]LogSavePackage: Moving '../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Saved/SM_FoldingTableF4D6A770466EE0B1D03445A02E42EE05.tmp' to '../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Content/Models/UVSetsMeshes/UV6/SM_FoldingTable.uasset'
+[2026.12.05-00.45.35:007][224]LogFileHelpers: Saving Package: /Game/Models/UVSetsMeshes/UV5/SM_Hellpod_Base
+[2026.12.05-00.45.35:007][224]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Models/UVSetsMeshes/UV5/SM_Hellpod_Base] ([1] browsable assets)...
+[2026.12.05-00.45.35:018][224]OBJ SavePackage:     Rendered thumbnail for [StaticMesh /Game/Models/UVSetsMeshes/UV5/SM_Hellpod_Base.SM_Hellpod_Base]
+[2026.12.05-00.45.35:018][224]OBJ SavePackage: Finished generating thumbnails for package [/Game/Models/UVSetsMeshes/UV5/SM_Hellpod_Base]
+[2026.12.05-00.45.35:029][224]LogSavePackage: Moving output files for package: /Game/Models/UVSetsMeshes/UV5/SM_Hellpod_Base
+[2026.12.05-00.45.35:029][224]LogSavePackage: Moving '../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Saved/SM_Hellpod_Base95F5F6EC4D6B5624330CDBB311285884.tmp' to '../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Content/Models/UVSetsMeshes/UV5/SM_Hellpod_Base.uasset'
+[2026.12.05-00.45.35:030][224]LogFileHelpers: Saving Package: /Game/Models/UVSetsMeshes/UV5/SM_Lightpost
+[2026.12.05-00.45.35:030][224]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Models/UVSetsMeshes/UV5/SM_Lightpost] ([1] browsable assets)...
+[2026.12.05-00.45.35:042][224]OBJ SavePackage:     Rendered thumbnail for [StaticMesh /Game/Models/UVSetsMeshes/UV5/SM_Lightpost.SM_Lightpost]
+[2026.12.05-00.45.35:042][224]OBJ SavePackage: Finished generating thumbnails for package [/Game/Models/UVSetsMeshes/UV5/SM_Lightpost]
+[2026.12.05-00.45.35:050][224]LogSavePackage: Moving output files for package: /Game/Models/UVSetsMeshes/UV5/SM_Lightpost
+[2026.12.05-00.45.35:050][224]LogSavePackage: Moving '../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Saved/SM_Lightpost201E995D44E26C355031B2909545189E.tmp' to '../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Content/Models/UVSetsMeshes/UV5/SM_Lightpost.uasset'
+[2026.12.05-00.45.35:051][224]LogFileHelpers: Saving Package: /Game/Models/UVSetsMeshes/UV10/SM_MetalFloor_Panel
+[2026.12.05-00.45.35:051][224]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Models/UVSetsMeshes/UV10/SM_MetalFloor_Panel] ([1] browsable assets)...
+[2026.12.05-00.45.35:062][224]OBJ SavePackage:     Rendered thumbnail for [StaticMesh /Game/Models/UVSetsMeshes/UV10/SM_MetalFloor_Panel.SM_MetalFloor_Panel]
+[2026.12.05-00.45.35:062][224]OBJ SavePackage: Finished generating thumbnails for package [/Game/Models/UVSetsMeshes/UV10/SM_MetalFloor_Panel]
+[2026.12.05-00.45.35:070][224]LogSavePackage: Moving output files for package: /Game/Models/UVSetsMeshes/UV10/SM_MetalFloor_Panel
+[2026.12.05-00.45.35:070][224]LogSavePackage: Moving '../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Saved/SM_MetalFloor_Panel4D93D42A4EC2AEEDC4E040AD180388C3.tmp' to '../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Content/Models/UVSetsMeshes/UV10/SM_MetalFloor_Panel.uasset'
+[2026.12.05-00.45.35:070][224]LogFileHelpers: Saving Package: /Game/Models/UVSetsMeshes/UV10/SM_Modular_Fence_High
+[2026.12.05-00.45.35:072][224]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Models/UVSetsMeshes/UV10/SM_Modular_Fence_High] ([1] browsable assets)...
+[2026.12.05-00.45.35:082][224]OBJ SavePackage:     Rendered thumbnail for [StaticMesh /Game/Models/UVSetsMeshes/UV10/SM_Modular_Fence_High.SM_Modular_Fence_High]
+[2026.12.05-00.45.35:082][224]OBJ SavePackage: Finished generating thumbnails for package [/Game/Models/UVSetsMeshes/UV10/SM_Modular_Fence_High]
+[2026.12.05-00.45.35:090][224]LogSavePackage: Moving output files for package: /Game/Models/UVSetsMeshes/UV10/SM_Modular_Fence_High
+[2026.12.05-00.45.35:090][224]LogSavePackage: Moving '../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Saved/SM_Modular_Fence_HighDF46AEA64D4ADBE296A8F381F266407E.tmp' to '../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Content/Models/UVSetsMeshes/UV10/SM_Modular_Fence_High.uasset'
+[2026.12.05-00.45.35:092][224]LogFileHelpers: Saving Package: /Game/Models/UVSetsMeshes/UV9/SM_ObjectiveTerminal
+[2026.12.05-00.45.35:092][224]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Models/UVSetsMeshes/UV9/SM_ObjectiveTerminal] ([1] browsable assets)...
+[2026.12.05-00.45.35:103][224]OBJ SavePackage:     Rendered thumbnail for [StaticMesh /Game/Models/UVSetsMeshes/UV9/SM_ObjectiveTerminal.SM_ObjectiveTerminal]
+[2026.12.05-00.45.35:103][224]OBJ SavePackage: Finished generating thumbnails for package [/Game/Models/UVSetsMeshes/UV9/SM_ObjectiveTerminal]
+[2026.12.05-00.45.35:124][224]LogSavePackage: Moving output files for package: /Game/Models/UVSetsMeshes/UV9/SM_ObjectiveTerminal
+[2026.12.05-00.45.35:124][224]LogSavePackage: Moving '../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Saved/SM_ObjectiveTerminal81B2D6D5414C7CA0E7BEE3B591B64FF8.tmp' to '../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Content/Models/UVSetsMeshes/UV9/SM_ObjectiveTerminal.uasset'
+[2026.12.05-00.45.35:125][224]LogFileHelpers: Saving Package: /Game/Models/UVSetsMeshes/UV6/SM_Pickaxe
+[2026.12.05-00.45.35:125][224]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Models/UVSetsMeshes/UV6/SM_Pickaxe] ([1] browsable assets)...
+[2026.12.05-00.45.35:138][224]OBJ SavePackage:     Rendered thumbnail for [StaticMesh /Game/Models/UVSetsMeshes/UV6/SM_Pickaxe.SM_Pickaxe]
+[2026.12.05-00.45.35:138][224]OBJ SavePackage: Finished generating thumbnails for package [/Game/Models/UVSetsMeshes/UV6/SM_Pickaxe]
+[2026.12.05-00.45.35:138][224]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Models/UVSetsMeshes/UV6/SM_Pickaxe" FILE="../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Content/Models/UVSetsMeshes/UV6/SM_Pickaxe.uasset" SILENT=true
+[2026.12.05-00.45.35:148][224]LogSavePackage: Moving output files for package: /Game/Models/UVSetsMeshes/UV6/SM_Pickaxe
+[2026.12.05-00.45.35:148][224]LogSavePackage: Moving '../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Saved/SM_Pickaxe540647194E183434143F63A7DACFE061.tmp' to '../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Content/Models/UVSetsMeshes/UV6/SM_Pickaxe.uasset'
+[2026.12.05-00.45.35:149][224]LogFileHelpers: Saving Package: /Game/Models/UVSetsMeshes/UV9/SM_Pickup_Ammo
+[2026.12.05-00.45.35:149][224]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Models/UVSetsMeshes/UV9/SM_Pickup_Ammo] ([1] browsable assets)...
+[2026.12.05-00.45.35:160][224]OBJ SavePackage:     Rendered thumbnail for [StaticMesh /Game/Models/UVSetsMeshes/UV9/SM_Pickup_Ammo.SM_Pickup_Ammo]
+[2026.12.05-00.45.35:160][224]OBJ SavePackage: Finished generating thumbnails for package [/Game/Models/UVSetsMeshes/UV9/SM_Pickup_Ammo]
+[2026.12.05-00.45.35:168][224]LogSavePackage: Moving output files for package: /Game/Models/UVSetsMeshes/UV9/SM_Pickup_Ammo
+[2026.12.05-00.45.35:168][224]LogSavePackage: Moving '../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Saved/SM_Pickup_AmmoF2F62D5946964C407BEB04BC21829AE6.tmp' to '../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Content/Models/UVSetsMeshes/UV9/SM_Pickup_Ammo.uasset'
+[2026.12.05-00.45.35:169][224]LogFileHelpers: Saving Package: /Game/Models/UVSetsMeshes/UV9/SM_Pickup_Grenade
+[2026.12.05-00.45.35:169][224]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Models/UVSetsMeshes/UV9/SM_Pickup_Grenade] ([1] browsable assets)...
+[2026.12.05-00.45.35:181][224]OBJ SavePackage:     Rendered thumbnail for [StaticMesh /Game/Models/UVSetsMeshes/UV9/SM_Pickup_Grenade.SM_Pickup_Grenade]
+[2026.12.05-00.45.35:181][224]OBJ SavePackage: Finished generating thumbnails for package [/Game/Models/UVSetsMeshes/UV9/SM_Pickup_Grenade]
+[2026.12.05-00.45.35:195][224]LogSavePackage: Moving output files for package: /Game/Models/UVSetsMeshes/UV9/SM_Pickup_Grenade
+[2026.12.05-00.45.35:195][224]LogSavePackage: Moving '../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Saved/SM_Pickup_GrenadeAB44270D49B09907E0543B9C5E7BD972.tmp' to '../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Content/Models/UVSetsMeshes/UV9/SM_Pickup_Grenade.uasset'
+[2026.12.05-00.45.35:196][224]LogFileHelpers: Saving Package: /Game/Models/UVSetsMeshes/UV9/SM_Pickup_Stims
+[2026.12.05-00.45.35:197][224]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Models/UVSetsMeshes/UV9/SM_Pickup_Stims] ([1] browsable assets)...
+[2026.12.05-00.45.35:207][224]OBJ SavePackage:     Rendered thumbnail for [StaticMesh /Game/Models/UVSetsMeshes/UV9/SM_Pickup_Stims.SM_Pickup_Stims]
+[2026.12.05-00.45.35:207][224]OBJ SavePackage: Finished generating thumbnails for package [/Game/Models/UVSetsMeshes/UV9/SM_Pickup_Stims]
+[2026.12.05-00.45.35:216][224]LogSavePackage: Moving output files for package: /Game/Models/UVSetsMeshes/UV9/SM_Pickup_Stims
+[2026.12.05-00.45.35:216][224]LogSavePackage: Moving '../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Saved/SM_Pickup_StimsC07BF86A4CD01117206A43A09ACD2BF9.tmp' to '../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Content/Models/UVSetsMeshes/UV9/SM_Pickup_Stims.uasset'
+[2026.12.05-00.45.35:217][224]LogFileHelpers: Saving Package: /Game/Models/UVSetsMeshes/UV7/SM_RoadBlockade
+[2026.12.05-00.45.35:217][224]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Models/UVSetsMeshes/UV7/SM_RoadBlockade] ([1] browsable assets)...
+[2026.12.05-00.45.35:228][224]OBJ SavePackage:     Rendered thumbnail for [StaticMesh /Game/Models/UVSetsMeshes/UV7/SM_RoadBlockade.SM_RoadBlockade]
+[2026.12.05-00.45.35:228][224]OBJ SavePackage: Finished generating thumbnails for package [/Game/Models/UVSetsMeshes/UV7/SM_RoadBlockade]
+[2026.12.05-00.45.35:237][224]LogSavePackage: Moving output files for package: /Game/Models/UVSetsMeshes/UV7/SM_RoadBlockade
+[2026.12.05-00.45.35:237][224]LogSavePackage: Moving '../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Saved/SM_RoadBlockadeCC2C819B424939CF5CBF50A91F93D3BA.tmp' to '../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Content/Models/UVSetsMeshes/UV7/SM_RoadBlockade.uasset'
+[2026.12.05-00.45.35:238][224]LogFileHelpers: Saving Package: /Game/Models/UVSetsMeshes/UV6/SM_Shovel
+[2026.12.05-00.45.35:238][224]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Models/UVSetsMeshes/UV6/SM_Shovel] ([1] browsable assets)...
+[2026.12.05-00.45.35:250][224]OBJ SavePackage:     Rendered thumbnail for [StaticMesh /Game/Models/UVSetsMeshes/UV6/SM_Shovel.SM_Shovel]
+[2026.12.05-00.45.35:250][224]OBJ SavePackage: Finished generating thumbnails for package [/Game/Models/UVSetsMeshes/UV6/SM_Shovel]
+[2026.12.05-00.45.35:250][224]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Models/UVSetsMeshes/UV6/SM_Shovel" FILE="../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Content/Models/UVSetsMeshes/UV6/SM_Shovel.uasset" SILENT=true
+[2026.12.05-00.45.35:261][224]LogSavePackage: Moving output files for package: /Game/Models/UVSetsMeshes/UV6/SM_Shovel
+[2026.12.05-00.45.35:261][224]LogSavePackage: Moving '../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Saved/SM_Shovel1917B3D6465C8AD126E38FAF65C22BA9.tmp' to '../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Content/Models/UVSetsMeshes/UV6/SM_Shovel.uasset'
+[2026.12.05-00.45.35:261][224]LogFileHelpers: Saving Package: /Game/Models/UVSetsMeshes/UV5/SM_SuperEarthFlag
+[2026.12.05-00.45.35:261][224]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Models/UVSetsMeshes/UV5/SM_SuperEarthFlag] ([1] browsable assets)...
+[2026.12.05-00.45.35:273][224]OBJ SavePackage:     Rendered thumbnail for [StaticMesh /Game/Models/UVSetsMeshes/UV5/SM_SuperEarthFlag.SM_SuperEarthFlag]
+[2026.12.05-00.45.35:273][224]OBJ SavePackage: Finished generating thumbnails for package [/Game/Models/UVSetsMeshes/UV5/SM_SuperEarthFlag]
+[2026.12.05-00.45.35:286][224]LogSavePackage: Moving output files for package: /Game/Models/UVSetsMeshes/UV5/SM_SuperEarthFlag
+[2026.12.05-00.45.35:286][224]LogSavePackage: Moving '../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Saved/SM_SuperEarthFlag79766FD344FC3F54CD2A1B9C31AB4BAA.tmp' to '../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Content/Models/UVSetsMeshes/UV5/SM_SuperEarthFlag.uasset'
+[2026.12.05-00.45.35:287][224]LogFileHelpers: Saving Package: /Game/Models/UVSetsMeshes/UV6/SM_Toolrack
+[2026.12.05-00.45.35:287][224]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Models/UVSetsMeshes/UV6/SM_Toolrack] ([1] browsable assets)...
+[2026.12.05-00.45.35:300][224]OBJ SavePackage:     Rendered thumbnail for [StaticMesh /Game/Models/UVSetsMeshes/UV6/SM_Toolrack.SM_Toolrack]
+[2026.12.05-00.45.35:300][224]OBJ SavePackage: Finished generating thumbnails for package [/Game/Models/UVSetsMeshes/UV6/SM_Toolrack]
+[2026.12.05-00.45.35:300][224]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Models/UVSetsMeshes/UV6/SM_Toolrack" FILE="../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Content/Models/UVSetsMeshes/UV6/SM_Toolrack.uasset" SILENT=true
+[2026.12.05-00.45.35:312][224]LogSavePackage: Moving output files for package: /Game/Models/UVSetsMeshes/UV6/SM_Toolrack
+[2026.12.05-00.45.35:312][224]LogSavePackage: Moving '../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Saved/SM_Toolrack5BFA6D594988C83441A7999A05498654.tmp' to '../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Content/Models/UVSetsMeshes/UV6/SM_Toolrack.uasset'
+[2026.12.05-00.45.35:313][224]LogFileHelpers: Saving Package: /Game/Models/UVSetsMeshes/UV7/SM_TurbineBlades
+[2026.12.05-00.45.35:313][224]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Models/UVSetsMeshes/UV7/SM_TurbineBlades] ([1] browsable assets)...
+[2026.12.05-00.45.35:325][224]OBJ SavePackage:     Rendered thumbnail for [StaticMesh /Game/Models/UVSetsMeshes/UV7/SM_TurbineBlades.SM_TurbineBlades]
+[2026.12.05-00.45.35:325][224]OBJ SavePackage: Finished generating thumbnails for package [/Game/Models/UVSetsMeshes/UV7/SM_TurbineBlades]
+[2026.12.05-00.45.35:336][224]LogSavePackage: Moving output files for package: /Game/Models/UVSetsMeshes/UV7/SM_TurbineBlades
+[2026.12.05-00.45.35:336][224]LogSavePackage: Moving '../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Saved/SM_TurbineBlades22EDBB4D46620EFB1A7FDA97E5FC0B60.tmp' to '../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Content/Models/UVSetsMeshes/UV7/SM_TurbineBlades.uasset'
+[2026.12.05-00.45.35:337][224]LogFileHelpers: Saving Package: /Game/Models/UVSetsMeshes/UV7/SM_TurbineShaft
+[2026.12.05-00.45.35:337][224]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Models/UVSetsMeshes/UV7/SM_TurbineShaft] ([1] browsable assets)...
+[2026.12.05-00.45.35:348][224]OBJ SavePackage:     Rendered thumbnail for [StaticMesh /Game/Models/UVSetsMeshes/UV7/SM_TurbineShaft.SM_TurbineShaft]
+[2026.12.05-00.45.35:348][224]OBJ SavePackage: Finished generating thumbnails for package [/Game/Models/UVSetsMeshes/UV7/SM_TurbineShaft]
+[2026.12.05-00.45.35:357][224]LogSavePackage: Moving output files for package: /Game/Models/UVSetsMeshes/UV7/SM_TurbineShaft
+[2026.12.05-00.45.35:357][224]LogSavePackage: Moving '../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Saved/SM_TurbineShaft0205138E418BCBE05A066F84FABDDEF3.tmp' to '../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Content/Models/UVSetsMeshes/UV7/SM_TurbineShaft.uasset'
+[2026.12.05-00.45.35:358][224]LogFileHelpers: Saving Package: /Game/Models/UVSetsMeshes/UV6/SM_VendingMachine
+[2026.12.05-00.45.35:358][224]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Models/UVSetsMeshes/UV6/SM_VendingMachine] ([1] browsable assets)...
+[2026.12.05-00.45.35:369][224]OBJ SavePackage:     Rendered thumbnail for [StaticMesh /Game/Models/UVSetsMeshes/UV6/SM_VendingMachine.SM_VendingMachine]
+[2026.12.05-00.45.35:369][224]OBJ SavePackage: Finished generating thumbnails for package [/Game/Models/UVSetsMeshes/UV6/SM_VendingMachine]
+[2026.12.05-00.45.35:377][224]LogSavePackage: Moving output files for package: /Game/Models/UVSetsMeshes/UV6/SM_VendingMachine
+[2026.12.05-00.45.35:377][224]LogSavePackage: Moving '../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Saved/SM_VendingMachine6C19AC5642B6FD49B122BDA6661A0CCD.tmp' to '../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Content/Models/UVSetsMeshes/UV6/SM_VendingMachine.uasset'
+[2026.12.05-00.45.35:379][224]LogFileHelpers: Saving Package: /Game/Models/UVSetsMeshes/UV5/SM_WallLight
+[2026.12.05-00.45.35:379][224]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Models/UVSetsMeshes/UV5/SM_WallLight] ([1] browsable assets)...
+[2026.12.05-00.45.35:389][224]OBJ SavePackage:     Rendered thumbnail for [StaticMesh /Game/Models/UVSetsMeshes/UV5/SM_WallLight.SM_WallLight]
+[2026.12.05-00.45.35:390][224]OBJ SavePackage: Finished generating thumbnails for package [/Game/Models/UVSetsMeshes/UV5/SM_WallLight]
+[2026.12.05-00.45.35:400][224]LogSavePackage: Moving output files for package: /Game/Models/UVSetsMeshes/UV5/SM_WallLight
+[2026.12.05-00.45.35:400][224]LogSavePackage: Moving '../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Saved/SM_WallLight3443DFEF40D5DE3D7E868E86E67F12CD.tmp' to '../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Content/Models/UVSetsMeshes/UV5/SM_WallLight.uasset'
+[2026.12.05-00.45.35:400][224]LogFileHelpers: Saving Package: /Game/Models/UVSetsMeshes/UV5/SM_Windmill_Base
+[2026.12.05-00.45.35:400][224]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Models/UVSetsMeshes/UV5/SM_Windmill_Base] ([1] browsable assets)...
+[2026.12.05-00.45.35:412][224]OBJ SavePackage:     Rendered thumbnail for [StaticMesh /Game/Models/UVSetsMeshes/UV5/SM_Windmill_Base.SM_Windmill_Base]
+[2026.12.05-00.45.35:412][224]OBJ SavePackage: Finished generating thumbnails for package [/Game/Models/UVSetsMeshes/UV5/SM_Windmill_Base]
+[2026.12.05-00.45.35:423][224]LogSavePackage: Moving output files for package: /Game/Models/UVSetsMeshes/UV5/SM_Windmill_Base
+[2026.12.05-00.45.35:423][224]LogSavePackage: Moving '../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Saved/SM_Windmill_Base612184BF44002CDF6ECB598658F6E260.tmp' to '../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Content/Models/UVSetsMeshes/UV5/SM_Windmill_Base.uasset'
+[2026.12.05-00.45.35:423][224]LogFileHelpers: Saving Package: /Game/Models/UVSetsMeshes/UV5/SM_Windmill_Roatation
+[2026.12.05-00.45.35:424][224]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Models/UVSetsMeshes/UV5/SM_Windmill_Roatation] ([1] browsable assets)...
+[2026.12.05-00.45.35:435][224]OBJ SavePackage:     Rendered thumbnail for [StaticMesh /Game/Models/UVSetsMeshes/UV5/SM_Windmill_Roatation.SM_Windmill_Roatation]
+[2026.12.05-00.45.35:435][224]OBJ SavePackage: Finished generating thumbnails for package [/Game/Models/UVSetsMeshes/UV5/SM_Windmill_Roatation]
+[2026.12.05-00.45.35:447][224]LogSavePackage: Moving output files for package: /Game/Models/UVSetsMeshes/UV5/SM_Windmill_Roatation
+[2026.12.05-00.45.35:447][224]LogSavePackage: Moving '../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Saved/SM_Windmill_RoatationFFD8517A47DA3CC4A272D7BE01B36B64.tmp' to '../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Content/Models/UVSetsMeshes/UV5/SM_Windmill_Roatation.uasset'
+[2026.12.05-00.45.35:447][224]LogFileHelpers: Saving Package: /Game/Models/UVSetsMeshes/UV4/SolarPanel
+[2026.12.05-00.45.35:448][224]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Models/UVSetsMeshes/UV4/SolarPanel] ([1] browsable assets)...
+[2026.12.05-00.45.35:459][224]OBJ SavePackage:     Rendered thumbnail for [StaticMesh /Game/Models/UVSetsMeshes/UV4/SolarPanel.SolarPanel]
+[2026.12.05-00.45.35:459][224]OBJ SavePackage: Finished generating thumbnails for package [/Game/Models/UVSetsMeshes/UV4/SolarPanel]
+[2026.12.05-00.45.35:459][224]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Models/UVSetsMeshes/UV4/SolarPanel" FILE="../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Content/Models/UVSetsMeshes/UV4/SolarPanel.uasset" SILENT=true
+[2026.12.05-00.45.35:470][224]LogSavePackage: Moving output files for package: /Game/Models/UVSetsMeshes/UV4/SolarPanel
+[2026.12.05-00.45.35:470][224]LogSavePackage: Moving '../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Saved/SolarPanelA398F7B44109D7DFFBB99EAD8B1BF8F1.tmp' to '../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Content/Models/UVSetsMeshes/UV4/SolarPanel.uasset'
+[2026.12.05-00.45.35:471][224]LogFileHelpers: Saving Package: /Game/Models/UVSetsMeshes/UV4/StairCase
+[2026.12.05-00.45.35:471][224]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Models/UVSetsMeshes/UV4/StairCase] ([1] browsable assets)...
+[2026.12.05-00.45.35:482][224]OBJ SavePackage:     Rendered thumbnail for [StaticMesh /Game/Models/UVSetsMeshes/UV4/StairCase.StairCase]
+[2026.12.05-00.45.35:482][224]OBJ SavePackage: Finished generating thumbnails for package [/Game/Models/UVSetsMeshes/UV4/StairCase]
+[2026.12.05-00.45.35:482][224]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Models/UVSetsMeshes/UV4/StairCase" FILE="../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Content/Models/UVSetsMeshes/UV4/StairCase.uasset" SILENT=true
+[2026.12.05-00.45.35:493][224]LogSavePackage: Moving output files for package: /Game/Models/UVSetsMeshes/UV4/StairCase
+[2026.12.05-00.45.35:493][224]LogSavePackage: Moving '../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Saved/StairCase8C66D3C747DFA08BB3F7EC8F5274A01D.tmp' to '../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Content/Models/UVSetsMeshes/UV4/StairCase.uasset'
+[2026.12.05-00.45.35:493][224]LogFileHelpers: Saving Package: /Game/Models/UVSetsMeshes/UV3/WallA
+[2026.12.05-00.45.35:494][224]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Models/UVSetsMeshes/UV3/WallA] ([1] browsable assets)...
+[2026.12.05-00.45.35:505][224]OBJ SavePackage:     Rendered thumbnail for [StaticMesh /Game/Models/UVSetsMeshes/UV3/WallA.WallA]
+[2026.12.05-00.45.35:505][224]OBJ SavePackage: Finished generating thumbnails for package [/Game/Models/UVSetsMeshes/UV3/WallA]
+[2026.12.05-00.45.35:505][224]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Models/UVSetsMeshes/UV3/WallA" FILE="../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Content/Models/UVSetsMeshes/UV3/WallA.uasset" SILENT=true
+[2026.12.05-00.45.35:516][224]LogSavePackage: Moving output files for package: /Game/Models/UVSetsMeshes/UV3/WallA
+[2026.12.05-00.45.35:516][224]LogSavePackage: Moving '../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Saved/WallA1CAEB39142FC05A984BF299075BF1AB9.tmp' to '../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Content/Models/UVSetsMeshes/UV3/WallA.uasset'
+[2026.12.05-00.45.35:517][224]LogFileHelpers: Saving Package: /Game/Models/UVSetsMeshes/UV3/WallCorner
+[2026.12.05-00.45.35:517][224]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Models/UVSetsMeshes/UV3/WallCorner] ([1] browsable assets)...
+[2026.12.05-00.45.35:528][224]OBJ SavePackage:     Rendered thumbnail for [StaticMesh /Game/Models/UVSetsMeshes/UV3/WallCorner.WallCorner]
+[2026.12.05-00.45.35:528][224]OBJ SavePackage: Finished generating thumbnails for package [/Game/Models/UVSetsMeshes/UV3/WallCorner]
+[2026.12.05-00.45.35:528][224]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Models/UVSetsMeshes/UV3/WallCorner" FILE="../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Content/Models/UVSetsMeshes/UV3/WallCorner.uasset" SILENT=true
+[2026.12.05-00.45.35:537][224]LogSavePackage: Moving output files for package: /Game/Models/UVSetsMeshes/UV3/WallCorner
+[2026.12.05-00.45.35:537][224]LogSavePackage: Moving '../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Saved/WallCornerACBF43894F534E4D4514CC8E0AF3C2C3.tmp' to '../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Content/Models/UVSetsMeshes/UV3/WallCorner.uasset'
+[2026.12.05-00.45.35:537][224]LogFileHelpers: Saving Package: /Game/Models/UVSetsMeshes/UV3/WallWindow
+[2026.12.05-00.45.35:538][224]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Models/UVSetsMeshes/UV3/WallWindow] ([1] browsable assets)...
+[2026.12.05-00.45.35:548][224]OBJ SavePackage:     Rendered thumbnail for [StaticMesh /Game/Models/UVSetsMeshes/UV3/WallWindow.WallWindow]
+[2026.12.05-00.45.35:548][224]OBJ SavePackage: Finished generating thumbnails for package [/Game/Models/UVSetsMeshes/UV3/WallWindow]
+[2026.12.05-00.45.35:548][224]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Models/UVSetsMeshes/UV3/WallWindow" FILE="../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Content/Models/UVSetsMeshes/UV3/WallWindow.uasset" SILENT=true
+[2026.12.05-00.45.35:557][224]LogSavePackage: Moving output files for package: /Game/Models/UVSetsMeshes/UV3/WallWindow
+[2026.12.05-00.45.35:557][224]LogSavePackage: Moving '../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Saved/WallWindow7ADA381A457ACBBF88799BAC23DD2DFB.tmp' to '../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Content/Models/UVSetsMeshes/UV3/WallWindow.uasset'
+[2026.12.05-00.45.35:558][224]LogFileHelpers: Saving Package: /Game/Models/UVSetsMeshes/UV11/WhaleBone_A
+[2026.12.05-00.45.35:558][224]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Models/UVSetsMeshes/UV11/WhaleBone_A] ([1] browsable assets)...
+[2026.12.05-00.45.35:569][224]OBJ SavePackage:     Rendered thumbnail for [StaticMesh /Game/Models/UVSetsMeshes/UV11/WhaleBone_A.WhaleBone_A]
+[2026.12.05-00.45.35:569][224]OBJ SavePackage: Finished generating thumbnails for package [/Game/Models/UVSetsMeshes/UV11/WhaleBone_A]
+[2026.12.05-00.45.35:578][224]LogSavePackage: Moving output files for package: /Game/Models/UVSetsMeshes/UV11/WhaleBone_A
+[2026.12.05-00.45.35:578][224]LogSavePackage: Moving '../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Saved/WhaleBone_A9044D59642EBBCF6EEF0599A92BFCF28.tmp' to '../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Content/Models/UVSetsMeshes/UV11/WhaleBone_A.uasset'
+[2026.12.05-00.45.35:662][224]LogFileHelpers: InternalPromptForCheckoutAndSave took 1.17 sec
+[2026.12.05-00.45.35:663][224]LogStreaming: Display: FlushAsyncLoading(512): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.05-00.45.35:725][224]LogChaosDD: Creating Chaos Debug Draw Scene for world Lvl_ZaneLevel
+[2026.12.05-00.45.35:729][224]LogAssetEditorSubsystem: Opening Asset editor for World /Game/Levels/Lvl_ZaneLevel.Lvl_ZaneLevel
+[2026.12.05-00.45.35:729][224]Cmd: MAP LOAD FILE="../../../../../Github Desktop/GameUnreal_Group1/Helldivers373/Content/Levels/Lvl_ZaneLevel.umap" TEMPLATE=0 SHOWPROGRESS=1 FEATURELEVEL=4
+[2026.12.05-00.45.35:750][224]LogWorld: UWorld::CleanupWorld for Lvl_TyLevel, bSessionEnded=true, bCleanupResources=true
+[2026.12.05-00.45.35:750][224]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.05-00.45.35:782][224]LogAudio: Display: Audio Device unregistered from world 'Lvl_TyLevel'.
+[2026.12.05-00.45.35:784][224]LogUObjectHash: Compacting FUObjectHashTables data took   0.90ms
+[2026.12.05-00.45.35:787][224]LogWorld: UWorld::CleanupWorld for Lvl_ZaneLevel, bSessionEnded=true, bCleanupResources=true
+[2026.12.05-00.45.35:787][224]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.05-00.45.35:817][224]LogUObjectHash: Compacting FUObjectHashTables data took   0.89ms
+[2026.12.05-00.45.35:848][224]LogUObjectHash: Compacting FUObjectHashTables data took   0.79ms
+[2026.12.05-00.45.35:851][224]LogAudio: Display: Audio Device (ID: 1) registered with world 'Lvl_ZaneLevel'.
+[2026.12.05-00.45.35:851][224]LogChaosDD: Creating Chaos Debug Draw Scene for world Lvl_ZaneLevel
+[2026.12.05-00.45.35:883][224]LogEditorServer: Finished looking for orphan Actors (0.000 secs)
+[2026.12.05-00.45.35:913][224]LogUObjectHash: Compacting FUObjectHashTables data took   0.79ms
+[2026.12.05-00.45.35:922][224]Cmd: MAP CHECKDEP NOCLEARLOG
+[2026.12.05-00.45.35:922][224]MapCheck: Map check complete: 0 Error(s), 0 Warning(s), took 0.065ms to complete.
+[2026.12.05-00.45.36:019][224]LogContentValidation: Enabled validators:
+[2026.12.05-00.45.36:019][224]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.05-00.45.36:019][224]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.05-00.45.36:019][224]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.05-00.45.36:019][224]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.05-00.45.36:019][224]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.05-00.45.36:019][224]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.05-00.45.36:019][224]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.05-00.45.36:019][224]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.05-00.45.36:019][224]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.05-00.45.36:019][224]LogContentValidation: Display: Starting to validate 41 assets (0 associated objects such as actors)
+[2026.12.05-00.45.36:019][224]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.05-00.45.36:019][224]AssetCheck: /Game/Models/UVSetsMeshes/UV8/CargoCrate Validating asset
+[2026.12.05-00.45.36:019][224]AssetCheck: /Game/Models/UVSetsMeshes/UV11/HumanSized_SmallRock Validating asset
+[2026.12.05-00.45.36:021][224]AssetCheck: /Game/Models/UVSetsMeshes/UV11/LargeRock Validating asset
+[2026.12.05-00.45.36:021][224]AssetCheck: /Game/Models/UVSetsMeshes/UV11/MediumRock Validating asset
+[2026.12.05-00.45.36:021][224]AssetCheck: /Game/Models/UVSetsMeshes/UV3/ModularWallTrim Validating asset
+[2026.12.05-00.45.36:021][224]AssetCheck: /Game/Models/UVSetsMeshes/UV3/ModularWallTrim_Corner Validating asset
+[2026.12.05-00.45.36:021][224]AssetCheck: /Game/Models/UVSetsMeshes/UV4/RoofRail Validating asset
+[2026.12.05-00.45.36:021][224]AssetCheck: /Game/Models/UVSetsMeshes/UV4/RoundWhiteDoor1 Validating asset
+[2026.12.05-00.45.36:021][224]AssetCheck: /Game/Models/UVSetsMeshes/UV9/SM_ArtilleryShell Validating asset
+[2026.12.05-00.45.36:021][224]AssetCheck: /Game/Models/UVSetsMeshes/UV2/SM_Artillery_Autoloader Validating asset
+[2026.12.05-00.45.36:021][224]AssetCheck: /Game/Models/UVSetsMeshes/UV2/SM_Artillery_FoundationA Validating asset
+[2026.12.05-00.45.36:021][224]AssetCheck: /Game/Models/UVSetsMeshes/UV7/SM_Barrel Validating asset
+[2026.12.05-00.45.36:021][224]AssetCheck: /Game/Models/UVSetsMeshes/UV7/SM_CargoCrate_Small Validating asset
+[2026.12.05-00.45.36:021][224]AssetCheck: /Game/Models/UVSetsMeshes/UV7/SM_ExplosvieBarrel Validating asset
+[2026.12.05-00.45.36:021][224]AssetCheck: /Game/Models/UVSetsMeshes/UV6/SM_FoldingChair Validating asset
+[2026.12.05-00.45.36:021][224]AssetCheck: /Game/Models/UVSetsMeshes/UV6/SM_FoldingTable Validating asset
+[2026.12.05-00.45.36:021][224]AssetCheck: /Game/Models/UVSetsMeshes/UV5/SM_Hellpod_Base Validating asset
+[2026.12.05-00.45.36:021][224]AssetCheck: /Game/Models/UVSetsMeshes/UV5/SM_Lightpost Validating asset
+[2026.12.05-00.45.36:021][224]AssetCheck: /Game/Models/UVSetsMeshes/UV10/SM_MetalFloor_Panel Validating asset
+[2026.12.05-00.45.36:021][224]AssetCheck: /Game/Models/UVSetsMeshes/UV10/SM_Modular_Fence_High Validating asset
+[2026.12.05-00.45.36:022][224]AssetCheck: /Game/Models/UVSetsMeshes/UV9/SM_ObjectiveTerminal Validating asset
+[2026.12.05-00.45.36:022][224]AssetCheck: /Game/Models/UVSetsMeshes/UV6/SM_Pickaxe Validating asset
+[2026.12.05-00.45.36:022][224]AssetCheck: /Game/Models/UVSetsMeshes/UV9/SM_Pickup_Ammo Validating asset
+[2026.12.05-00.45.36:022][224]AssetCheck: /Game/Models/UVSetsMeshes/UV9/SM_Pickup_Grenade Validating asset
+[2026.12.05-00.45.36:022][224]AssetCheck: /Game/Models/UVSetsMeshes/UV9/SM_Pickup_Stims Validating asset
+[2026.12.05-00.45.36:022][224]AssetCheck: /Game/Models/UVSetsMeshes/UV7/SM_RoadBlockade Validating asset
+[2026.12.05-00.45.36:022][224]AssetCheck: /Game/Models/UVSetsMeshes/UV6/SM_Shovel Validating asset
+[2026.12.05-00.45.36:022][224]AssetCheck: /Game/Models/UVSetsMeshes/UV5/SM_SuperEarthFlag Validating asset
+[2026.12.05-00.45.36:022][224]AssetCheck: /Game/Models/UVSetsMeshes/UV6/SM_Toolrack Validating asset
+[2026.12.05-00.45.36:022][224]AssetCheck: /Game/Models/UVSetsMeshes/UV7/SM_TurbineBlades Validating asset
+[2026.12.05-00.45.36:022][224]AssetCheck: /Game/Models/UVSetsMeshes/UV7/SM_TurbineShaft Validating asset
+[2026.12.05-00.45.36:022][224]AssetCheck: /Game/Models/UVSetsMeshes/UV6/SM_VendingMachine Validating asset
+[2026.12.05-00.45.36:022][224]AssetCheck: /Game/Models/UVSetsMeshes/UV5/SM_WallLight Validating asset
+[2026.12.05-00.45.36:022][224]AssetCheck: /Game/Models/UVSetsMeshes/UV5/SM_Windmill_Base Validating asset
+[2026.12.05-00.45.36:022][224]AssetCheck: /Game/Models/UVSetsMeshes/UV5/SM_Windmill_Roatation Validating asset
+[2026.12.05-00.45.36:022][224]AssetCheck: /Game/Models/UVSetsMeshes/UV4/SolarPanel Validating asset
+[2026.12.05-00.45.36:022][224]AssetCheck: /Game/Models/UVSetsMeshes/UV4/StairCase Validating asset
+[2026.12.05-00.45.36:022][224]AssetCheck: /Game/Models/UVSetsMeshes/UV3/WallA Validating asset
+[2026.12.05-00.45.36:022][224]AssetCheck: /Game/Models/UVSetsMeshes/UV3/WallCorner Validating asset
+[2026.12.05-00.45.36:022][224]AssetCheck: /Game/Models/UVSetsMeshes/UV3/WallWindow Validating asset
+[2026.12.05-00.45.36:022][224]AssetCheck: /Game/Models/UVSetsMeshes/UV11/WhaleBone_A Validating asset
+[2026.12.05-00.45.36:022][224]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.05-00.45.36:023][224]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.05-00.45.36:023][224]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.05-00.45.36:023][224]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 41
+[2026.12.05-00.45.36:023][224]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.05-00.45.36:023][224]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.05-00.45.36:023][224]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.05-00.45.36:023][224]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.12.05-00.45.36:023][224]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.05-00.45.36:023][224]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.05-00.45.36:264][226]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2026.12.05-00.45.36:274][226]LogSlate: Display: Synchronously lazy loading font file '../../../Engine/Content/Slate/Fonts/Roboto-Regular.ttf' with subface index 0 in Render thread.
+[2026.12.05-00.45.36:274][226]LogSlate: Display: Took 0.000375 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-Regular.ttf' (155K) on Render thread.
+[2026.12.05-00.45.36:274][226]LogSlate: Display: Freetype font face in memory successfully created with synchronously loaded raw font file '../../../Engine/Content/Slate/Fonts/Roboto-Regular.ttf' subface 0 in Render thread.
+[2026.12.05-00.45.36:274][226]LogSlate: Display: Font face '../../../Engine/Content/Slate/Fonts/Roboto-Regular.ttf' subface index 0 successfully added to font face map in Render thread.
